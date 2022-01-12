@@ -22,7 +22,7 @@ Every team tends to have a slightly different strategy for creating branches and
 
 Basically, you should first fork this repo. Then, in your copy of this repo is where you should make branches for pull requests.
 
-It is recommended that you first make an Issue for the feature to add or problem to address if there is not already one for it. 
+It is recommended that you first make an Issue for the feature to add or problem to address if there is not already one for it. To communicate with others that you will commit to this issue, assign yourself to the issue, make sure it is associated with a Project, and set the Issue's Project status to "In Progress".
 
 When you are ready to start making changes to the project, create a branch in your local repo. It helps to prefix the name of the branch with the issue number, followed by a hyphen-delimited set of words describing the change.
 
