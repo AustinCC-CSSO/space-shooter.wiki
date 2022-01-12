@@ -2,7 +2,7 @@
 
 ## Why so Organized?
 
-There are some very direct or extremely high priority changes that may at times be made directly to the code. Although this may happen more when a project gets started, the goal is to maintain a regular process for making changes to the code that will be most amenable to collaboration. When just one or two people are involved in a project, it's understandable to feel as though organized project management is not so important. However, you will always want to stay open to the possibility that you will do a very good job and that others will be attracted to the project. You will want to be ready for that time. Also, keeping your project organized will help you personally keep track of what's being done and why, give you tools for reviewing what has been done, provide incentive for centralized documentation, and many more benefits.
+There are some very specific or extremely high priority changes that may at times be made directly to the code. Although this may happen more when a project gets started, the goal is to maintain a regular process for making changes to the code that will be most amenable to collaboration. When just one or two people are involved in a project, it's understandable to feel as though organized project management is not so important. However, you will always want to stay open to the possibility that you will do a very good job and that others will be attracted to the project. You will want to be ready for that time. Also, keeping your project organized will help you personally keep track of what's being done and why, give you tools for reviewing what has been done, provide incentive for centralized documentation, and many more benefits.
 
 ## The Agile Methodology
 
