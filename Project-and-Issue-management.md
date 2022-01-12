@@ -18,11 +18,15 @@ For example, in the Project (Epic) for making a more complete space shooter (an 
 
 ## Branching
 
-Every team tends to have a slightly different strategy for creating branches and where they go. The primary strategy I have found to be most effective is called Forking Workflow and is [described in great detail by Atlassian](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow). This document outlines the gist of how branches should be managed for this project. Remember `upstream` is the main repo you want to get your changes into. `origin` is your own copy (fork) of the repo where you should push branches that contain the changes you want to get upstream. When you make your PR, you can either create it from a branch already in your fork, or use the PR tool to make a new branch.
+Every team tends to have a slightly different strategy for creating branches and where they go. The primary strategy I have found to be most effective is called Forking Workflow and is [described in great detail by Atlassian](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow). This document outlines the gist of how branches should be managed for this project. Remember `upstream` is the main repo you want to get your changes into. `origin` is your own copy (fork) of the repo where you should push branches that contain the changes you want to get upstream.
 
 Basically, you should first fork this repo. Then, in your copy of this repo is where you should make branches for pull requests.
 
-It is recommended that you first make an Issue for the feature to add or problem to address if there is not already one for it. Then, you should make a Pull Request and name you branch based on the PR number. When you create the PR, GitHub will let you optionally create a branch that is by default prefixed with PR number, and is a hyphen-delimited string composed of the PR title. You should shorten this to maybe five words max.
+It is recommended that you first make an Issue for the feature to add or problem to address if there is not already one for it. 
+
+When you are ready to start making changes to the project, create a branch in your local repo. It helps to prefix the name of the branch with the issue number, followed by a hyphen-delimited set of words describing the change.
+
+After pushing the branch up to your fork, you can make a Pull Request. You can either link the PR to the Issue through the PR or Issue settings, or use [certain keywords](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue) in the commits to link them.
 
 ## Who Should Do What?
 
