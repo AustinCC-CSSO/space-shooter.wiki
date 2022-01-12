@@ -16,6 +16,14 @@ Pull Requests should be created for Issues to define specific things that must b
 
 For example, in the Project (Epic) for making a more complete space shooter (an ambitious goal that very well may become more focused), many Issues have been created in the spirit of making our basic shooter more complete, such as adding a score, adding levels, adding music, more versatile input, etc. For each of these issues, at least one Pull Request will be made in order to address the issue. For instance, a PR #2 was made for Issue #1 to add a score. Since the PR successfully resulted in adding a score, both were closed. We might make another issue, either as part of this Epic or another, to improve the score feature. Maybe make the scoreboard look nicer, have a smarter scoring system, etc.
 
+## Branching
+
+Every team tends to have a slightly different strategy for creating branches and where they go. The primary strategy I have found to be most effective is called Forking Workflow and is [described in great detail by Atlassian](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow). This document outlines the gist of how branches should be managed for this project. Remember `upstream` is the main repo you want to get your changes into. `origin` is your own copy (fork) of the repo where you should push branches that contain the changes you want to get upstream. When you make your PR, you can either create it from a branch already in your fork, or use the PR tool to make a new branch.
+
+Basically, you should first fork this repo. Then, in your copy of this repo is where you should make branches for pull requests.
+
+It is recommended that you first make an Issue for the feature to add or problem to address if there is not already one for it. Then, you should make a Pull Request and name you branch based on the PR number. When you create the PR, GitHub will let you optionally create a branch that is by default prefixed with PR number, and is a hyphen-delimited string composed of the PR title. You should shorten this to maybe five words max.
+
 ## Who Should Do What?
 
 This is a very loose and open kind of project. If an idea comes to you that would be really cool for this project, go ahead and add an issue! The maintainers will ultimately determine what direction this project goes, but if you have a really interesting idea, it is sure to be strongly considered.
