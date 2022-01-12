@@ -18,7 +18,7 @@ For example, in the Project (Epic) for making a more complete space shooter (an 
 
 ## Who Should Do What?
 
-This is a very loose and open kind of project. If an idea comes to you that would be really cool for this project, go ahead an add an issue! The maintainers will ultimately determine what direction this project goes, but if you have a really interesting idea, it is sure to be strongly considered.
+This is a very loose and open kind of project. If an idea comes to you that would be really cool for this project, go ahead and add an issue! The maintainers will ultimately determine what direction this project goes, but if you have a really interesting idea, it is sure to be strongly considered.
 
 If you have a really cool idea and also a plan to make it happen, then such a change is almost sure to be accepted. If you make an issue that is not getting much traction, providing a PR for it will certainly get our attention.
 
